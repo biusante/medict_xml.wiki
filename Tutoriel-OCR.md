@@ -16,7 +16,9 @@ Le logiciel _FineReader_ se destine à son client principal, les bureaux, où il
 
 ![image1](https://user-images.githubusercontent.com/5686231/108424762-e3791e00-7239-11eb-96ed-d6dbc9d1f90e.png)
 
-(TODO image globale de l’écran pas trop large avec flèches désignant les parties)
+(TODO image globale de l’écran pas trop large avec flèches désignant les parties, et surtout, où appuyer pour retrouver le formulaire des options)
+
+Avant de charger vos premières images, il est important de décocher l’option « _Traiter automatiquement les images…_ », afin de maîtriser vous-mêmes le moment où vous déclenchez l’opération. Les options de traitement cochées ci-dessous se sont avérées les meilleures pour l’instant.
 
 ![image5](https://user-images.githubusercontent.com/5686231/108425239-79ad4400-723a-11eb-9043-80356169d656.png)
 
