@@ -1,6 +1,6 @@
-FineReader pour des dictionnaires de médecine
+**FineReader 15 pour des dictionnaires de médecine, mémoire d’expériences acquises.**
 
-La reconnaissance de caractères (OCR) résulte d’une chaîne de traitement avec plusieurs étapes où l’utilisateur peut apporter des optimisations, en fonction de ses sources et de ses objectifs. Les opérations successives effectuées par le logiciel qui permettent une intervention d’un opérateur :
+La reconnaissance de caractères (OCR) résulte d’une chaîne de traitement avec plusieurs étapes où l’utilisateur peut apporter des optimisations, en fonction de ses sources et de ses objectifs. Le logiciel permet l’intervention d’un opérateur pour paramétrage pour les opérations suivantes :
 
 ![ops](https://user-images.githubusercontent.com/5686231/108426915-ac583c00-723c-11eb-8fc8-795de079d8fc.png)
 
@@ -10,10 +10,14 @@ La reconnaissance de caractères (OCR) résulte d’une chaîne de traitement av
 * exporter le texte [Enregistrer la page]
 
 
-# Ouvrir un projet OCR 
+# Ouvrir un projet OCR et traitement des images
+
+Le logiciel _FineReader_ se destine à son client principal, les bureaux, où il sert surtout à créer des pdf cherchables, son slogan est en effet « _ABBYY FineReader PDF : La solution PDF intelligente_ ». Notre utilisation est différente puisque nous souhaitons produire un document traitement de textes structuré (qui rentrera ensuite dans une chaîne XML-TEI). _FineReader_ propose une interface de numérisation soignée, mais il faut la trouver, sur l’écran d’accueil, chercher dans la barre Fichier / (Créer ou Ouvrir) projet d’OCR.
+
 ![image1](https://user-images.githubusercontent.com/5686231/108424762-e3791e00-7239-11eb-96ed-d6dbc9d1f90e.png)
 
-# Réglage du traitement d’image
+(TODO image globale de l’écran pas trop large avec flèches désignant les parties)
+
 ![image5](https://user-images.githubusercontent.com/5686231/108425239-79ad4400-723a-11eb-9043-80356169d656.png)
 
 
