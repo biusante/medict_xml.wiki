@@ -1,8 +1,13 @@
 **FineReader 15 pour des dictionnaires de médecine, mémoire d’expériences acquises.**
 
+
 Pour plus d’informations, on peut consulter [documentation complète (en)](https://help.abbyy.com/en-us/finereader/15/user_guide/workwithocr) du logiciel, mais on trouvera ici des trucs et astuces acquis avec l’expérience, afin d’être au plus vite opérationnel au meilleur niveau de qualité.
 
 La reconnaissance de caractères (OCR) résulte d’une chaîne de traitement avec plusieurs étapes où l’utilisateur peut apporter des optimisations, en fonction de ses sources et de ses objectifs. Le logiciel permet l’intervention d’un opérateur pouvant ajuster les paramètres des opérations suivantes :
+
+# Table of Contents
+
+-
 
 ![ops](https://user-images.githubusercontent.com/5686231/108426915-ac583c00-723c-11eb-8fc8-795de079d8fc.png)
 
